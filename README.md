@@ -9,7 +9,10 @@ Downloads are under **Releases** on the right.
 ## Install
 **Windows:** unpack the ZIP and open `Saltglass.exe`. The program is not signed, so Windows may show "Windows protected your PC". Compare the checksum in the release notes with your file first. Then choose "More info" and "Run anyway".
 
-**Android:** when a release has an APK, open it on the phone and allow the install. You need a controller; there are no touch controls. It has not been tried on a real phone yet.
+**Android:** open the APK on the phone and allow the install. Hold the phone sideways. Play by touch or with a controller. A newer version installs over the older one and keeps your journey.
+
+## Updates
+From 0.15 on, the Windows version tells you when a new version is out. Press F5 between fights and it fetches, checks and starts it. On Android the same line in the menu opens the download page. To look for updates, the game asks GitHub for the newest release once when it starts. You can turn that off in the options.
 
 ## Controls
 | | Controller | Keyboard |
@@ -23,6 +26,8 @@ Downloads are under **Releases** on the right.
 | Inspect | View | R |
 | Logbook | press the left stick | G |
 | Pause menu | Start | P or Tab |
+
+**Touch:** the stick or a tap walks. Tap a foe for the forecast, tap it again to attack. Tap your own hero for all actions. Tap the tray to throw the dice. Hold a finger on something to look closer. Drag moves the view, two fingers zoom. Options, "Play with" chooses touch, controller or automatic.
 
 `HOW TO PLAY.txt` in the download explains everything else.
 
