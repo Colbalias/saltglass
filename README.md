@@ -22,12 +22,14 @@ From 0.15 on, the Windows version tells you when a new version is out. Press F5 
 | Back, all actions | right button | Esc or Backspace |
 | Next hero, turn order | shoulder buttons | Q and E |
 | Sneak, details | left button | F |
+| Go alone, or join again | left trigger | V |
+| Call everyone | right trigger | C |
 | End turn (hold) | top button | T |
 | Inspect | View | R |
 | Logbook | press the left stick | G |
 | Pause menu | Start | P or Tab |
 
-**Touch:** the stick or a tap walks. Tap a foe for the forecast, tap it again to attack. Tap your own hero for all actions. Tap the tray to throw the dice. Hold a finger on something to look closer. Drag moves the view, two fingers zoom. Options, "Play with" chooses touch, controller or automatic.
+**Touch:** the stick or a tap walks. Tap a foe for the forecast, tap it again to attack. Tap your own hero for all actions. While exploring, tap a hero to lead them, and use Go alone and Call all to split or gather the party. Tap the tray to throw the dice. Hold a finger on something to look closer. Drag moves the view, two fingers zoom. Options, "Play with" chooses touch, controller or automatic.
 
 `HOW TO PLAY.txt` in the download explains everything else.
 
